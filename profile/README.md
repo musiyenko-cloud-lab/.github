@@ -1,7 +1,7 @@
 
-# Musiyenko Cloud Lab (MCL)
-
-### Beyond the Cloud
+<p align="center">
+  <img src="https://raw.githubusercontent.com/musiyenko-cloud-lab/.github/main/profile/mcl-banner_new.png" alt="Musiyenko Cloud Lab — Beyond the Cloud" width="100%">
+</p>
 
 ## About the Lab
 
